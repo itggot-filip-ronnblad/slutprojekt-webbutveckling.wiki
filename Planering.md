@@ -17,4 +17,4 @@ Jag ska göra en promotionsida för ett eventuellt gymnasieprojekt. Sidan ska ku
 Jag tänkte att implementera en hamburgermeny och använda css på den hamburgermenyn.
 
 ## Bildbehandling
-För bildbehandling ska jag göra de flesta bilder på sidan. Jag tänkte självklart photoshopa tårtor så att de får hjul och kanske lägga in tårtan på en racingbana eller liknande.
+För bildbehandling ska jag göra de flesta bilder på sidan. Jag tänkte använda mig av lagermasker för att få bilden av tårtorna att få hjul och även lägga till bakgrunder som en racingbana eller liknande.
