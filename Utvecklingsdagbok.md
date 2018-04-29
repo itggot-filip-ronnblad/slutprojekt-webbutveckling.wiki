@@ -1,3 +1,14 @@
+# 2018-04-29
+
+## Vad har jag gjort idag?
+Idag har jag gjort klart min bild till startsidan och implementerat denna på sidan. Jag har även försökt få menyn att fungera med hjälp av javascript men jag har inte lyckats.
+
+## Vad var svårt?
+Att försöka implementera menyn då jag inte kommer ihåg hur man gjorde.
+
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag få menyn att fungera och sedan ska jag fortsätta med mediaquerys för att få startsidan anpassad för desktop.
+
 # 2018-04-27
 
 ## Vad har jag gjort idag?
