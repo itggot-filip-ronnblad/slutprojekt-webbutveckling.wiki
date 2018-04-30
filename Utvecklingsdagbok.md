@@ -1,3 +1,14 @@
+# 2018-04-30
+
+## Vad har jag gjort idag?
+Idag har jag försökt med att implementera javascript men en en gång inte lyckats så jag har istället stylat menyn som jag vill ha den för att senare kunna implementera javascript. Jag har även gjort en förbättrad meny ikon som inte längre är vit mellan ränderna.
+
+## Vad var svårt?
+Självklart var javascript svårt att implementera men utöver det så var det svårt att komma på en bra väg att ta för att placera ut meny elementen utan att göra det för krångligt. Jag ville inte i början göra ett nytt grid till den men bestämde mig för att göra det ändå för det var den lättaste vägen att ta.
+
+## Vad ska jag göra nästa gång?
+Om jag inte har kommit på en lösning eller fått hjälp med javascript innan nästa gång så kommer jag att implementera mediaquerys för att anpassa startsidan för desktop.
+
 # 2018-04-29
 
 ## Vad har jag gjort idag?
