@@ -1,3 +1,14 @@
+# 2018-05-01
+
+## Vad har jag gjort idag?
+Idag har jag använt mig av mediaquerys för att anpassa min startsida för desktop.
+
+## Vad var svårt?
+Det svåraste idag var att ändra storleken på objekten i menyn. Stängknappen ville inte bli större när jag försökte göra den större. Problemet var att ett font-size kommandon gällda alla länkar i menyn vilket även gällde stängknappen även om jag bara ville att det skulle gälla de andra elementen. Jag löste detta genom att istället göra fyra sepparata kommandon för varje klass i menyn.
+
+## Vad ska jag göra nästa gång?
+Nästa gång om jag inte har löst javascript problemet så kommer jag börja med delsidan Vad är tårt me hjul. Jag kanske även skapar en fin logga till hemsidan.
+
 # 2018-04-30
 
 ## Vad har jag gjort idag?
