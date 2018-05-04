@@ -1,3 +1,14 @@
+# 2018-05-04
+
+## Vad har jag gjort idag?
+Idag har jag fått min meny att fungera med javascript på både mobil och desktop.
+
+## Vad var svårt?
+Att implementera javascript var svår tills jag såg att det fanns en guide till det på classroom. Något annat som var svårt var att få menyn att se bra ut igen då allting blev fel när menyn skulle följa ett gridsystem. Jag löste genom att istället endast använda mig av margins.
+
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag börja med nästa sida vilket kommer att bli Vad är tårt me hjul.
+
 # 2018-05-01
 
 ## Vad har jag gjort idag?
