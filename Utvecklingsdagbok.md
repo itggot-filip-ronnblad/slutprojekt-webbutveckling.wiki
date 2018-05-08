@@ -1,3 +1,15 @@
+# 2018-05-08
+
+## Vad har jag gjort idag?
+Idag har jag gjort vad är tårt me hjul sidan till mobil och jag har gjort nästan hela desktop versionen där jag behöver lägga in tårtor. Jag har även lagt in en hem knapp i menyn som tar en tillbaka till startsidan.
+
+## Vad var svårt?
+Först hade jag problem med att få html dokumentet att följa css angivningarna jag gav den. Misstaget jag gjorde var att jag inte hade lagt in en import för mitt css dokument i min main.css.scss.
+
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag lägga in tårtor som pekar på de olika frågorna och dessa ska jag lägga in i ett sprites generator. Sedan ska jag börja med nästa sida vilket antagligen kommer att bli sponsra sidan.
+
+
 # 2018-05-04
 
 ## Vad har jag gjort idag?
