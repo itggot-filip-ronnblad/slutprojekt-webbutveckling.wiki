@@ -1,3 +1,14 @@
+# 2018-05-18
+
+## Vad har jag gjort idag?
+Idag har jag använt photoshop för att få fina pixelbilder på tårtor in på min hemsida. Jag använde även spritesheet generator för att få in dessa två bilder i ett spritesheet. Jag implementerade sedan dessa in i hemsidan.
+
+## Vad var svårt?
+Idag flöt det på ganska bra och det var inte mycket jag hade problem med. Det största problemet jag hade var att när jag använde background-image så syntes bilden en och en halv gång om den var mindre än en hel box i gridsystemet. Jag löste detta med background-repeat med hjälp av Felix.
+
+## Vad ska jag göra nästa gång?
+Nästa gång är det dags att börja med nästa sida som antagligen kommer att vara sponsra sidan.
+
 # 2018-05-08
 
 ## Vad har jag gjort idag?
