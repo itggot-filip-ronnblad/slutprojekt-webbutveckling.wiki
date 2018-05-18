@@ -7,7 +7,7 @@ Idag har jag använt photoshop för att få fina pixelbilder på tårtor in på 
 Idag flöt det på ganska bra och det var inte mycket jag hade problem med. Det största problemet jag hade var att när jag använde background-image så syntes bilden en och en halv gång om den var mindre än en hel box i gridsystemet. Jag löste detta med background-repeat med hjälp av Felix.
 
 ## Vad ska jag göra nästa gång?
-Nästa gång är det dags att börja med nästa sida som antagligen kommer att vara sponsra sidan.
+Nästa gång är det dags att börja med nästa sida som antagligen kommer att vara sponsra sidan. Kommer antagligen också lägga in menyknappen i samma spritesheet som tårtorna.
 
 # 2018-05-08
 
