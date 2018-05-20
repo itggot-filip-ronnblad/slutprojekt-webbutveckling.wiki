@@ -1,3 +1,14 @@
+# 2018-05-20
+
+## Vad har jag gjort idag?
+Idag la jag in menyknappen i samma spritesheet som de två tårtorna. Jag gjorde även sidan för att sponsra för båda mobil och desktop. Med sponsra sidan gjorde jag även sammanfattningssidan där man ser sina uppgifter igen.
+
+## Vad var svårt?
+Det var svårt att få menyknappen att visas när jag hade satt in den i spritesheetet. Jag löste det genom att inte använda mig av background-image som jag hade försökt göra utan att istället använda mig av endast background vilket löste problemet. Annars flöt det på ganska bra idag.
+
+Vad ska jag göra nästa gång?
+Nästa gång så ska jag börja med den sista sidan vilket kommer att vara nyhetssidan. På denna sidan ska jag både använda photoshop för att redigera bilder till sidan samtidigt som jag kommer att göra alla andra elementen till sidan.
+
 # 2018-05-18
 
 ## Vad har jag gjort idag?
