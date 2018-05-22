@@ -1,3 +1,14 @@
+# 2018-05-22
+
+## Vad har jag gjort idag?
+Idag har jag gjort nyhetssidan nästan klar det ända jag saknar är bilderna som jag ska använda photoshop på.
+
+## Vad var svårt?
+Jag lycakdes inte riktigt få till tårtbilderna på mobilsidan då dessa blev avklippta på undersidan. Jag insåg däremot senare att jag bara hade glömt att sätta width och height på klasserna.
+
+## Vad ska jag göra nästa gång?
+Nästa gånga ska jag använda photoshop för att göra bilderna till nyhetssidan.
+
 # 2018-05-20
 
 ## Vad har jag gjort idag?
