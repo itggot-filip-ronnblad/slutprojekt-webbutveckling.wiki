@@ -7,7 +7,9 @@
 
 Bilder efter ändringar
 [Bild_1 startsidan. Ändrade antalet kolumner i main](https://github.com/itggot-filip-ronnblad/slutprojekt-webbutveckling/blob/master/slutprojekt-webbutveckling/misc/%C3%84ndring_1.jpg)
+
 [Bild_2 vad är sidan. Ändrade position på tårtorna](https://github.com/itggot-filip-ronnblad/slutprojekt-webbutveckling/blob/master/slutprojekt-webbutveckling/misc/%C3%84ndring_2.jpg)
+
 [Bild_3 nyhetssidan. Ändrade layouten på elementen](https://github.com/itggot-filip-ronnblad/slutprojekt-webbutveckling/blob/master/slutprojekt-webbutveckling/misc/%C3%84ndring_3.jpg)
 
 ## Beskrivning 
