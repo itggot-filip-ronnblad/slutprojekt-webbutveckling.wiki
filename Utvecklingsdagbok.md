@@ -1,3 +1,14 @@
+# 2018-05-23
+
+## Vad har jag gjort idag?
+Idag så har jag använt mig av photoshop för att göra de två bilderna som ska finnas på desktopvyn på nyhetssidan. Jag har även implementerat dessa bilderna i min kod.
+
+## Vad var svårt? 
+Idag gick faktiskt allt ganska felfritt utan större problem.
+
+## Vad ska jag göra nästa gång?
+Nu är jag sågott som klar och nästa gång så ska jag spela in filmen som visar hemsidan om jag inte kommer på något annat att ändra på innan dess. 
+
 # 2018-05-22
 
 ## Vad har jag gjort idag?
