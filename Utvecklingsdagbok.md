@@ -1,7 +1,7 @@
 # 2018-05-23
 
 ## Vad har jag gjort idag?
-Idag så har jag använt mig av photoshop för att göra de två bilderna som ska finnas på desktopvyn på nyhetssidan. Jag har även implementerat dessa bilderna i min kod.
+Idag så har jag använt mig av photoshop för att göra de två bilderna som ska finnas på desktopvyn på nyhetssidan. Jag har även implementerat dessa bilderna i min kod. Jag har även ändrat på mina skisser för att visa ändringarna jag har gjort i min design och lagt upp dessa på github.
 
 ## Vad var svårt? 
 Idag gick faktiskt allt ganska felfritt utan större problem.
