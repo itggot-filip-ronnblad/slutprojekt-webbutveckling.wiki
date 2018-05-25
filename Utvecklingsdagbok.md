@@ -1,3 +1,14 @@
+# 2018-05-25
+
+## Vad har jag gjort idag?
+Idag så har jag gjort lite små grejer på min hemsida. Jag la till exempel in en hoverfunktion på mina knappar. Jag tog även bort kommentarer jag inte visste fanns. Jag fixade även så att titeln hade samma font som resten av sidan då jag såg att de var olika. Jag hade satt fonten på titeln i ett annat scss dokument än de vanliga fonterna vilket var problemet.
+
+## Vad var svårt?
+Det fanns inte så mycket som var svårt denna gången då det endast var små grejer jag fixade.
+
+## Vad ska jag göra nästa gång?
+Jag är klar!
+
 # 2018-05-23
 
 ## Vad har jag gjort idag?
